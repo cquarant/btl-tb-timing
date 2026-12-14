@@ -1,0 +1,167 @@
+G,DUT,REF,MCP,DAQ,scanned,OV,delayE,attGain,ith1,ith2,n,run,CONF,angle,ithE,fixed,note
+1,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,3.00,0b0111111,0,10,18,4,3807 3811 3813 3830,74,52,10,3.00/18/10/0111111/0 ; 1.50/18/10/0111111/0 ; 4.00/18/10/0001111/0,"logged attGain=0 but comment ""set attgain to 7"": 3811"
+2,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,3.00,0b0111111,3,10,18,1,3808,74,52,10,3.00/18/10/0111111/0,
+3,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,3.00,0b0111111,7,10,18,2,3809 3810,74,52,10,3.00/18/10/0111111/0,"attGain uncertain: ""comment attgain in .ini"": 3810"
+4,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,1.50,0b0111111,0,10,18,1,3812,74,52,10,3.00/18/10/0111111/0,
+5,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,0.90,0b0111111,0,10,18,2,3814 3817,74,52,10,1.50/18/10/0111111/0,
+6,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,0.90,0b0111111,7,10,18,1,3815,74,52,10,1.50/18/10/0111111/0,
+7,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,3.00,0b0011111,0,10,18,1,3816,74,52,10,3.00/18/10/0011111/0,
+8,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,0.90,0b0111111,1,10,18,1,3818,74,52,10,1.50/18/10/0111111/0,
+9,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,0.90,0b0111111,2,10,18,1,3819,74,52,10,1.50/18/10/0111111/0,
+10,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,0.90,0b0111111,3,10,18,2,3820 3821,74,52,10,1.50/18/10/0111111/0,RED alarm: 3820
+11,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,0.90,0b0111111,3,scan,18,2,3822 3823,74,52,10,1.50/18/10/0111111/0,
+12,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,3.00,0b0111111,0,11,18,4,3824 3825 3826 3827,74,52,10,4.00/18/10/0001111/0,
+13,"FE4587 (ASIC6; logged as FE3871, ALDO off ~0.25V) [beam on ASIC7]","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ith2filter,,4.00,0b0111111,0,11,18,2,3828 3829,74,52,10,4.00/18/10/0001111/0,
+14,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4502 (DM317, ASIC4)",before digitizer,config_ith1,,3.00,0b0111111,0,10,18,1,3849,75,52,10,4.00/18/10/1111111/0,
+15,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0111111,0,10,18,1,3850,75,52,2,4.00/18/2/1111111/0,
+16,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4502 (DM317, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b1111111,0,10,18,7,3851 3852 3853 3854 3855 3857 3858,75,52,4 ; 6,4.00/18/4/1111111/0 ; 4.00/18/6/1111111/0,
+17,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b1111111,0,10,18,2,3863 3897,76,52 40,6 ; 2,4.00/18/6/1111111/0 ; 3.00/18/2/1111111/0,
+18,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0011111,0,10,18,4,3864 3873 3877 3895,76,52 40,6 ; 4 ; 2,4.00/18/6/0011111/0 ; 3.00/18/16/0011111/0 ; 3.00/18/6/0011111/0 ; 3.00/18/2/0011111/0,logged twice (ithE 4 and 6): 3873
+19,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0000111,0,10,18,4,3865 3866 3867 3893,76,52 40,6 ; 16 ; 2,4.00/18/6/0000111/0 ; 4.00/18/16/0000111/0 ; 3.00/18/2/0000111/0,
+20,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,2.50,0b0000111,0,10,18,1,3870,76,52,16,2.50/18/16/0000111/0,
+21,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0000011,0,10,18,2,3871 3892,76,52 40,16 ; 2,3.00/18/16/0000011/0 ; 3.00/18/2/0000011/0,
+22,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0001111,0,10,18,2,3872 3894,76,52 40,16 ; 2,3.00/18/16/0001111/0 ; 3.00/18/2/0001111/0,
+23,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0111111,0,10,18,3,3878 3880 3896,76,52 40,6 ; 2,3.00/18/6/0111111/0 ; 3.00/18/2/0111111/0,
+24,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0000001,0,10,18,2,3881 3891,76,52 40,6 ; 2,3.00/18/6/0111111/0 ; 3.00/18/2/0000001/0,
+25,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0000001,2,10,18,1,3882,76,52,6,3.00/18/6/0111111/2,
+26,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0000001,1,10,18,1,3884,76,52,6,3.00/18/6/0111111/1,
+27,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0001111,0,scan,18,1,3901,76,40,2,3.00/18/2/0001111/0,
+28,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0001111,0,15,18,1,3905,76,40,scan: 1 to 60,3.00/18/2/0001111/0,
+29,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,,3.00,0b0000111,0,scan,18,2,3906 3908,76,40,2,3.00/18/2/0000111/0,
+30,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,"ASIC4 scanned, ASIC7 fixed",3.00,0b0011111,0,scan,18,2,3909 3910,76,40,2,3.00/18/2/0001111/0,
+31,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,"ASIC4 scanned, ASIC7 fixed",3.00,0b0011111,0,15,18,2,3913 3914,76,40,scan: 1 to 60,3.00/18/2/0001111/0,
+32,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",before digitizer,config_ith1_ithefilter,"ASIC4 scanned, ASIC7 fixed",3.00,0b0000111,0,10,8,4,3916 3917 3918 3919,76,40,4,3.00/8/4/0000111/0,
+33,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",digitizer,config_ith1_ithefilter,"ASIC4 scanned, ASIC7 fixed",3.00,0b0000111,0,10,8,2,3920 3922,76,40,4,3.00/8/4/0000111/0,
+34,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",digitizer,config_ith1_ithefilter,"ASIC4 scanned, ASIC7 fixed",scan,0b0001111,0,10,8,3,3938 3939 3940,76,40,20,3.00/8/4/0001111/0,
+35,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",digitizer,config_ith1_ithefilter,"ASIC4 scanned, ASIC7 fixed",3.00,0b0001111,0,10,8,6,3941 3945 3946 3949 3951 3952,76,40,scan 1 to 61 step 2,3.00/8/4/0001111/0,"""ithE scan for DUT"" but fixedAsic=7: 3941 3945 3946 3949 3951 3952"
+36,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",digitizer,config_ith1_ithefilter,,scan,0b0001111,0,10,8,4,3923 3924 3925 3926,76,40,2,3.00/8/4/0011111/0,
+37,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",digitizer,config_ith1_ith2_ithefilter,,3.00,0b0001111,0,scan,20,1,3956,76,40,20,3.00/8/4/0001111/0,
+38,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",digitizer,config_ith1_ith2_ithefilter,,3.00,0b0001111,0,scan,30,2,3957 3960,76,40,20,3.00/8/4/0001111/0,
+39,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",digitizer,config_ith1_ith2_ithefilter,,3.00,0b0001111,0,scan,40,2,3962 3963,76,40,20,3.00/8/4/0001111/0,
+40,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",digitizer,config_ith1_ith2_ithefilter,,3.00,0b0001111,0,scan,50,1,3964,76,40,20,3.00/8/4/0001111/0,
+41,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",digitizer,config_ith1_ith2_ithefilter,,3.00,0b0001111,0,scan,60,1,3966,76,40,20,3.00/8/4/0001111/0,
+42,"FE4587 (ASIC7; logged as FE3871, ALDO off ~0.25V)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ith2_ithefilter,,3.00,0b0001111,0,scan,60,2,3970 3973,76,40,20,3.00/8/4/0001111/0,unclear whether the digitizer is already removed here: 3970
+43,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0001111,0,10,8,1,3976,77,40,20,3.00/8/20/0001111/0,
+44,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0000111,0,10,8,1,3977,77,40,20,3.00/8/20/0000111/0,
+45,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,3,4013 4014 4055,79,52,20,3.00/8/20/0001111/0,"wrong config (""bad runs""): 4013 4014"
+46,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.50,0b0001111,0,scan,60,2,4015 4016,79,52,20,3.00/8/20/0001111/0,"wrong config (""bad runs""): 4015 4016"
+47,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.20,0b0001111,0,scan,60,1,4017,79,52,20,3.00/8/20/0001111/0,"wrong config (""bad runs""): 4017"
+48,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b0001111,0,scan,60,1,4018,79,52,20,3.00/8/20/0001111/0,"wrong config (""bad runs""): 4018"
+49,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b0001111,0,scan,60,1,4019,79,52,20,3.00/8/20/0001111/0,"wrong config (""bad runs""): 4019"
+50,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0001111,0,scan,60,1,4020,79,52,20,3.00/8/20/0001111/0,"wrong config (""bad runs""): 4020"
+51,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.50,0b0001111,0,scan,60,1,4022,79,52,20,3.00/8/20/0001111/0,"wrong config (""bad runs""): 4022"
+52,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b0011111,2,scan,60,2,4032 4033,79,52,5,3.00/8/20/0001111/0,
+53,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0011111,0,scan,60,2,4056 4057,79,52,20,3.00/8/20/0001111/0,
+54,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b1111111,0,scan,60,1,4058,79,52,12,3.00/8/20/0001111/0,
+55,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,1,scan,60,1,4059,79,52,6,3.00/8/20/0001111/0,
+56,"FE4405 (PKU R,D)","FE4519 (DM348, ASIC4)",unclear,empty,,empty,empty,empty,empty,empty,1,4036,79,,,,empty row in the log (MCP alignment): 4036
+57,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0001111,0,10,8,7,3980 3981 3983 3984 3986 3987 3988,78,0 30 20 10 -10 -20 -30,20,3.00/8/20/0001111/0,
+58,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",absent,config_ith1_ithefilter,,3.00,0b0001111,0,10,8,6,3989 3990 3991 3992 3993 3994,78,52,20,3.00/8/20/0001111/0,"ith1 empty in the log, 10 from external information: 3989 3990 3991 3992 3993 3994"
+59,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer,config_ith1_ith2tbt_ithefilter,,3.00,0b0001111,0,10,scan,17,4076 4078 4080 4083 4084 4085 4087 4088 4089 4090 4091 4092 4094 4095 4096 4099 4100,81,52,20,3.00/40/20/0001111/0,
+60,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer,config_ith1_ith2tbt_ithefilter,,3.00,0b0001111,0,20,scan,7,4391 4404 4405 4406 4407 4408 4409,92 94,52,20,3.00/8/20/0001111/0 ; 3.00/40/20/0001111/0,
+61,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",scope,config_ith1_ithefilter,,0.90,0b1111111,5,10,not used,3,4173 4174 4175,83,52,20,3.00/40/20/0001111/0,"wrong DAQ config according to the log: 4173 4174 4175 | delayE logged 0b11111111 (8 bits), read as 0b1111111: 4174 4175"
+62,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",scope,config_ith1_ith2tbt_ithefilter,,3.00,0b0001111,0,10,scan,10,4176 4177 4178 4179 4180 4181 4237 4238 4239 4240,83 86,52,20,3.00/40/20/0001111/0,
+63,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",scope,config_ith1_ith2tbt_ithefilter,,0.90,0b1111111,2,10,7,1,4182,83,52,1,3.00/40/20/0001111/0,
+64,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",scope,config_ith1_ith2tbt_ithefilter,,0.90,0b1111111,1,10,7,1,4183,83,52,1,3.00/40/20/0001111/0,
+65,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",scope,config_ith1_ith2tbt_ithefilter,,0.90,0b1111111,0,10,7,5,4184 4185 4186 4187 4188,83,52,1 ; 2 ; 3 ; 4 ; 5,3.00/40/20/0001111/0,
+66,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",scope,config_ith1_ith2tbt_ithefilter,,0.90,0b1111111,0,10,scan,11,4189 4190 4191 4192 4241 4242 4243 4244 4245 4246 4247,83 86,52,5,3.00/40/20/0001111/0,
+67,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",scope,config_ith1_ith2tbt_ithefilter,,3.00,0b0001111,0,20,scan,4,4361 4363 4364 4367,90,52,20,3.00/40/20/0001111/0,
+68,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer,config_ith1_ithefilter,,0.90,0b1111111,0,scan,60,2,4268 4269,88,52,5 (range_e=3),3.00/8/20/0001111/0,
+69,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer,config_ith1_ithefilter,,1.20,0b0111111,0,scan,60,3,4270 4272 4273,88,52,4 (range_e=3),3.00/8/20/0001111/0,
+70,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer,config_ith1_ithefilter,,2.00,0b0001111,0,scan,60,2,4277 4278,88,52,7 (range_e=3),3.00/8/20/0001111/0,
+71,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,1,4281,88,52,20 (range_e=3),3.00/8/20/0001111/0,
+72,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer*,config_ith1_ith2tbt_ithefilter,,3.00,0b0001111,0,20,scan,17,4303 4306 4307 4308 4310 4311 4312 4313 4314 4316 4317 4318 4320 4324 4325 4327 4328,90,52,5 ; 20 ; 1,3.00/40/20/0001111/0,ithE=5 probably wrong: 4303 | ithE=1 (the others 20): 4324
+73,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer*,config_ith1_ith2tbt_ithefilter,,2.00,0b0001111,0,20,scan,2,4329 4330,90,52,20,3.00/40/20/0001111/0,
+74,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer*,config_ith1_ith2tbt_ithefilter,,0.90,0b1111111,1,10,scan,4,4335 4336 4338 4340,90,52,20,3.00/40/20/0001111/0,energy peak too high with attGain=1: 4335 | logged twice: 4340
+75,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer*,config_ith1_ith2tbt_ithefilter,,0.90,0b1111111,0,10,scan,6,4343 4344 4346 4347 4348 4349,90,52,20,3.00/40/20/0001111/0,
+76,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer*,config_ith1_ith2tbt_ithefilter,,1.20,0b0111111,0,10,scan,7,4350 4351 4354 4355 4356 4357 4358,90,52,20,3.00/40/20/0001111/0,
+77,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",digitizer*,empty,,empty,empty,empty,empty,empty,1,4304,90,,(realized 5 was probably wrong and inherited from 0.9 OV settings),,empty row in the log: 4304
+78,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",scope,config_ith1_ith2_ithefilter_vmax,,3.00,0b0001111,0,scan,scan,2,4368 4369,90,52,20,3.00/8/20/0001111/0,
+79,FE4587 (PKU AA),"FE4519 (DM348, ASIC4)",scope,config_ith1_ith2_ithefilter_vmax,,0.90,0b1111111,1,scan,scan,1,4371,90,52,7 (range=0),3.00/8/20/0001111/0,
+80,"FE3871 real (PKU A,R)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,1,3,60,1,4060,80,52,6,3.00/8/20/0001111/0,
+81,"FE3871 real (PKU A,R)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,1,scan,60,1,4069,80,52,16,3.00/8/20/0001111/0,
+82,"FE3871 real (PKU A,R)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b1111111,0,scan,60,2,4070 4072,80,52,20,3.00/8/20/0001111/0,
+83,"FE3871 real (PKU A,R)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0011111,0,scan,60,1,4073,80,52,28,3.00/8/20/0001111/0,
+84,"FE3871 real (PKU A,R)","FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,2,4074 4075,80,52,35,3.00/8/20/0001111/0,
+85,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,3.00,0b0000001,0,10,60,1,4109,82,52,20,3.00/8/20/0001111/0,
+86,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,3.00,0b0000011,0,10,60,1,4110,82,52,20,3.00/8/20/0001111/0,
+87,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,3.00,0b0000111,0,10,60,1,4111,82,52,20,3.00/8/20/0001111/0,
+88,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,3.00,0b0001111,0,10,60,1,4112,82,52,20,3.00/8/20/0001111/0,
+89,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,3.00,0b0011111,0,10,60,1,4113,82,52,20,3.00/8/20/0001111/0,
+90,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,3.00,0b0111111,0,10,60,1,4114,82,52,20,3.00/8/20/0001111/0,
+91,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,3.00,0b1111111,0,10,60,1,4115,82,52,20,3.00/8/20/0001111/0,
+92,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,2.00,0b0000001,0,10,60,1,4116,82,52,20,3.00/8/20/0001111/0,
+93,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,2.00,0b0000011,0,10,60,1,4117,82,52,20,3.00/8/20/0001111/0,
+94,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,2.00,0b0000111,0,10,60,1,4118,82,52,20,3.00/8/20/0001111/0,
+95,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,2.00,0b0001111,0,10,60,1,4119,82,52,20,3.00/8/20/0001111/0,
+96,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,2.00,0b0011111,0,10,60,1,4120,82,52,20,3.00/8/20/0001111/0,
+97,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,2.00,0b0111111,0,10,60,1,4121,82,52,20,3.00/8/20/0001111/0,
+98,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,2.00,0b1111111,0,10,60,1,4122,82,52,20,3.00/8/20/0001111/0,
+99,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,1.20,0b0000001,0,10,60,1,4123,82,52,20,3.00/8/20/0001111/0,
+100,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,1.20,0b0000011,0,10,60,1,4124,82,52,20,3.00/8/20/0001111/0,
+101,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,1.20,0b0000111,0,10,60,1,4125,82,52,20,3.00/8/20/0001111/0,
+102,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,1.20,0b0001111,0,10,60,1,4126,82,52,20,3.00/8/20/0001111/0,
+103,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,1.20,0b0011111,0,10,60,1,4127,82,52,20,3.00/8/20/0001111/0,
+104,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,1.20,0b0111111,0,10,60,1,4128,82,52,20,3.00/8/20/0001111/0,empty spills: 4128
+105,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,1.20,0b1111111,1,10,60,1,4130,82,52,20,3.00/8/20/0001111/0,
+106,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,1.20,0b1111111,0,10,60,1,4131,82,52,20,3.00/8/20/0001111/0,
+107,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,0.90,0b1111111,4,10,60,1,4132,82,52,20,3.00/8/20/0001111/0,
+108,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,0.90,0b0111111,2,10,60,1,4133,82,52,20,3.00/8/20/0001111/0,
+109,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,0.90,0b0011111,2,10,60,1,4134,82,52,20,3.00/8/20/0001111/0,
+110,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,0.90,0b0001111,2,10,60,1,4135,82,52,20,3.00/8/20/0001111/0,
+111,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1,,0.90,0b0000111,2,10,60,1,4136,82,52,20,3.00/8/20/0001111/0,
+112,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,2,4139 4140,82,52,20 ; 25,3.00/8/20/0001111/0,
+113,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0001111,0,scan,60,2,4141 4142,82,52,7,3.00/8/20/0001111/0,
+114,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0111111,0,scan,60,1,4143,82,52,7,3.00/8/20/0001111/0,central spills empty: 4143
+115,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b1111111,1,3,60,2,4146 4147,82,52,3,3.00/8/20/0001111/0,same settings as 4150 but only ith1=3: 4146
+116,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b1111111,1,scan,60,1,4150,82,52,3,3.00/8/20/0001111/0,spills 20-29 missing: 4150
+117,FE3966 (DM9000),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,5,scan,60,1,4166,82,52,1,3.00/8/20/0001111/0,
+118,FE3959 (DM9003),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0001111,0,10,60,1,4193,84,52,20,3.00/8/20/0001111/0,
+119,FE3959 (DM9003),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,2,4194 4196,84,52,20,3.00/8/20/0001111/0,
+120,FE3959 (DM9003),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0001111,0,10,60,3,4198 4201 4202,84,52,20 ; 10 ; 30,3.00/8/20/0001111/0,
+121,FE3959 (DM9003),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0001111,0,scan,60,1,4203,84,52,30,3.00/8/20/0001111/0,
+122,FE3959 (DM9003),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b1111111,1,10,60,2,4204 4205,84,52,10 ; 15,3.00/8/20/0001111/0,
+123,FE3959 (DM9003),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b1111111,1,scan,60,2,4212 4214,84,52,15,3.00/8/20/0001111/0,
+124,FE3959 (DM9003),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,4,scan,60,1,4216,84,52,7,3.00/8/20/0001111/3,
+125,FE3959 (DM9003),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,3,scan,60,1,4217,84,52,7,3.00/8/20/0001111/3,
+126,FE4008 (DM9005),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter (wrong version: CONF 84),,0.90,0b1111111,3,scan,60,1,4218,85,52,7,3.00/8/20/0001111/3,no DUT data (valid for REF+MCP): 4218
+127,FE4008 (DM9005),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,3,scan,60,2,4219 4220,85,52,7,3.00/8/20/0001111/3,no DUT data (valid for REF+MCP): 4219 4220
+128,FE4008 (DM9005),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0111111,0,scan,60,2,4231 4232,85,52,20 (range_e=0),3.00/8/20/0001111/3,
+129,FE4008 (DM9005),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0111111,0,scan,60,2,4233 4234,85,52,30 (range_e=0),3.00/8/20/0001111/3,
+130,FE4008 (DM9005),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b1111111,0,scan,60,2,4235 4236,85,52,30 (range_e=0) ; 20 (range_e=0),3.00/8/20/0001111/3,
+131,FE4008 (DM9005),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithe,,1.20,0b1111111,7,scan,60,1,4378,91,52,1 (range=0),3.00/8/20/0001111/0,
+132,FE4008 (DM9005),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithe,,0.90,0b1111111,7,scan,60,3,4386 4387 4389,91,52,1 (range=0),3.00/8/20/0001111/0,very low energy: 4386 4387 4389
+133,FE3904 (DM9001),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,2,4248 4257,87,52,20 (range_e=3),3.00/8/20/0001111/3,
+134,FE3904 (DM9001),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0001111,0,scan,60,1,4249,87,52,30 (range_e=0),3.00/8/20/0001111/3,delayE maybe wrong: at 4258 the log says it was 0b0111111: 4249
+135,FE3904 (DM9001),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0111111,0,scan,60,3,4250 4251 4258,87,52,30 (range_e=0),3.00/8/20/0001111/3,
+136,FE3904 (DM9001),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b1111111,0,scan,60,1,4252,87,52,20 (range_e=0),3.00/8/20/0001111/3,OV 3.00 set by mistake: 4252
+137,FE3904 (DM9001),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b1111111,1,scan,60,3,4253 4254 4259,87,52,15 (range_e=0),3.00/8/20/0001111/3,
+138,FE3904 (DM9001),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,5,scan,60,2,4255 4256,87,52,1 (range_e=0),3.00/8/20/0001111/3,
+139,FE3904 (DM9001),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b1111111,2,scan,60,1,4260,87,52,15 (range_e=0),3.00/8/20/0001111/3,
+140,FE3904 (DM9001),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,3,scan,60,1,4264,87,52,1 (range_e=0),3.00/8/20/0001111/3,
+141,FE3904 (DM9001),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,2,scan,60,1,4265,87,52,1 (range_e=0),3.00/8/20/0001111/3,
+142,FE3903 (DM9004),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,3,4289 4291 4292,89,52,17 (range_e=3),3.00/8/20/0001111/3,
+143,FE3903 (DM9004),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0001111,0,scan,60,3,4294 4295 4296,89,52,17 (range_e=3),3.00/8/20/0001111/3,"""wrong delayE"": 4294 4295 4296"
+144,FE3903 (DM9004),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0011111,0,scan,60,2,4297 4298,89,52,7 (range_e=0),3.00/8/20/0001111/3,
+145,FE3903 (DM9004),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b1111111,0,scan,60,1,4299,89,52,3 (range_e=0),3.00/8/20/0001111/3,
+146,FE3903 (DM9004),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,1,scan,60,3,4300 4301 4302,89,52,1 (range_e=0),3.00/8/20/0001111/3,
+147,FE3799 (DM9002),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,2,4392 4393,93,52,17 (range=3),3.00/8/20/0001111/0,
+148,FE3799 (DM9002),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,2.00,0b0011111,0,scan,60,2,4394 4395,93,52,7 (range=3),3.00/8/20/0001111/0,
+149,FE3799 (DM9002),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,1.20,0b0111111,0,scan,60,1,4399,93,52,3 (range=3),3.00/8/20/0001111/0,
+150,FE3799 (DM9002),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b0001111,0,scan,60,1,4400,93,52,7 (range=0),3.00/8/20/0001111/0,delayE and attGain too low: 4400
+151,FE3799 (DM9002),"FE4519 (DM348, ASIC4)",unclear,config_ith1_ithefilter,,0.90,0b1111111,1,scan,60,1,4403,93,52,7 (range=0),3.00/8/20/0001111/0,
+152,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,digitizer,config_ith1,,3.00,0b0001111,0,15,60,13,4427 4428 4429 4430 4431 4432 4433 4434 4435 4436 4437 4438 4439,95,52,17,3.00/8/20/0001111/0,
+153,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,digitizer,config_ith1,,0.90,0b1111111,1,scan,60,1,4479,95,52,7,3.00/8/20/0001111/0,
+154,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,scope,tofhir_h4daq_thr-scan,,3.00,0b0001111,0,scan,60,13,4441 4442 4443 4446 4447 4448 4449 4450 4451 4452 4454 4455 4456,95,52,17,3.00/8/20/0001111/0,
+155,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,scope,tofhir_h4daq_thr-scan,,0.90,0b1111111,1,scan,60,10,4457 4458 4459 4461 4462 4463 4466 4467 4477 4478,95,52,7,3.00/8/20/0001111/0,wrong range_e: 4457 4458 4459 4461 4462 4463 4466 4467 | logged twice: 4463 | RAW DELETED: 4477
+156,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,digitizer,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,23,4480 4481 4482 4484 4485 4486 4487 4592 4595 4596 4599 4600 4601 4602 4603 4604 4605 4606 4607 4608 4609 4610 4611,95,52,30 (range=0) ; 20 (range=0) ; 15 (range=0) ; 15(range=0),3.00/8/20/0001111/0,
+157,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,digitizer,config_ith1_ithefilter,,0.90,0b1111111,1,scan,60,25,4529 4531 4533 4534 4535 4539 4540 4543 4544 4545 4546 4549 4551 4552 4553 4554 4556 4557 4560 4561 4562 4564 4565 4566 4567,95,52,7 (range=0),3.00/8/20/0001111/0,muons: 4529
+158,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,digitizer,config_ith1_ithefilter,,1.20,0b1111111,1,scan,60,5,4569 4573 4574 4576 4580,95,52,15 (range=0),3.00/8/20/0001111/0,
+159,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,digitizer,config_ith1_ithefilter,,2.00,0b0011111,0,scan,60,6,4581 4582 4583 4584 4585 4591,95,52,15 (range=0),3.00/8/20/0001111/0,
+160,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,unclear,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,2,4488 4489,95,52,15 (range=0),3.00/8/20/0001111/0,
+161,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,unclear,config_ith1_ithefilter,,0.90,0b1111111,1,scan,60,1,4530,95,52,7 (range=0),3.00/8/20/0001111/0,
+162,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,scope,config_ith1_ithefilter,,3.00,0b0001111,0,scan,60,5,4490 4491 4509 4513 4514,95,52,15 (range=0),3.00/8/20/0001111/0,
+163,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,scope,config_ith1_ithefilter,,0.90,0b1111111,1,scan,60,8,4493 4495 4496 4497 4498 4499 4515 4516,95,52,7 (range=0),3.00/8/20/0001111/0,last spills empty: 4516
+164,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,scope,config_ith1_ithefilter,,1.20,0b1111111,1,scan,60,5,4503 4504 4505 4506 4507,95,52,15 (range=0),3.00/8/20/0001111/0,
+165,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,scope,config_ith1_ithefilter,,2.00,0b0011111,0,scan,60,3,4510 4511 4512,95,52,15 (range=0),3.00/8/20/0001111/0,stopped with ctrl+c: 4511
+166,"FE4519 (DM348, ASIC4) @45deg",FE4587 (ASIC7) @52deg,scope*,config_ith1_ithefilter,,0.90,0b1111111,1,scan,60,7,4517 4518 4519 4520 4521 4522 4528,95,52,7 (range=0),3.00/8/20/0001111/0,the scope does not save C3 and C4: 4521

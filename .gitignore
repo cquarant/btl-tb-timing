@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+output*/
+*.npz
+*.root
+AutoDict*
+*.bak
+\#*#
+.#*
+*~
+logbook_groups/logbook_*.csv
